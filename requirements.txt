@@ -1,0 +1,10 @@
+# ╦╔═╔═╗╔═╗  ComfyUI Nodes Requirements Installer
+# ╠╩╗╠╣ ║    Kentucky Fried ComfyUI
+# ╩ ╩╚  ╚═╝  The Colonel's Secret Recipe
+# Author: BradPita | Version: 1.1.1 
+# KFC ComfyUI Nodes Requirements Installer - Dependencies
+# 
+# packaging 用于版本比较功能
+# 如果未安装，程序会自动尝试安装
+
+packaging>=21.0

@@ -108,7 +108,7 @@ python KFC_ComfyUI_Nodes_Requirements_Installer.py \
 
 **方式 B：手动输入**
 - 如果 GUI 不可用，可以手动输入路径
-- 例如：`E:\AI\ComfyUI\I`
+- 例如：`E:\AI\ComfyUI\`
 
 ### 步骤 2：选择 Python 可执行文件
 
@@ -591,6 +591,7 @@ python KFC_ComfyUI_Nodes_Requirements_Installer.py \
 **Date**: 2025-11-28
 
 **Enjoy your Kentucky Fried ComfyUI! 🍗✨**
+
 
 
 
